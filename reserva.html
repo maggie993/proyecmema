@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservación UPP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            width: 450px;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            border-left: 10px solid #4b0082;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4b0082;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #4b0082;
+            box-shadow: 0 0 4px rgba(75, 0, 130, 0.4);
+        }
+
+        button {
+            width: 100%;
+            background: #4b0082;
+            color: white;
+            padding: 12px;
+            border: none;
+            margin-top: 20px;
+            font-size: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #330066;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Reservación de Espacios UPP</h2>
+
+        <label>Nombre del Usuario:</label>
+        <input type="text" placeholder="Ingresa tu nombre" />
+
+        <label>Correo Institucional:</label>
+        <input type="email" placeholder="tucorreo@upp.edu.mx" />
+
+        <label>Matrícula:</label>
+        <input type="text" placeholder="Ejemplo: 202100001" />
+
+        <label>Selecciona el Espacio:</label>
+        <select>
+            <option>Aula</option>
+            <option>Salón</option>
+            <option>Auditorio</option>
+            <option>Cancha de Básquet</option>
+            <option>Cancha de Fútbol</option>
+            <option>Laboratorio</option>
+        </select>
+
+        <button>Enviar Reservación</button>
+    </div>
+
+</body>
+</html>

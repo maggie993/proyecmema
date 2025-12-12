@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPP – Sistema de Reservas</title>
+
+ 
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f2f2f2;
+    }
+
+    header {
+      width: 100%;
+      background: #4b0082;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .menu {
+      display: flex;
+      gap: 25px;
+      font-weight: 600;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .content {
+      padding: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 70px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-left: 5px solid #4b0082;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #4b0082;
+      font-weight: 700;
+    }
+
+    .card p {
+      color: #333;
+      font-size: 14px;
+    }
+
+    .map-container {
+      width: 100%;
+      height: 500px;
+      margin-top: 40px;
+      border-radius: 15px;
+      overflow: hidden;
+      border: 3px solid #4b0082;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      text-align: center;
+      background: #000;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>UPP– Sistema de Reservas</h1>
+  <nav class="menu">
+    <a href="file:///C:/Users/Maggie/Downloads/Proyecto%20mis%20oco/eleccion.html">Inicio</a>
+    <a href="file:///C:/Users/Maggie/Downloads/Proyecto%20mis%20oco/reserva.html">Reservas</a>
+  </nav>
+</header>
+
+<div class="content">
+  <h2>Bienvenido(a) al Panel Principal</h2>
+  <p>Consulta salas, eventos, actividades y espacios disponibles en la UPP.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Reservar Aula o Laboratorio</h3>
+      <p>Consulta disponibilidad de salones, laboratorios o auditorios y realiza una reserva fácilmente.</p>
+       <div class="card" style="background-image: url('Aulas.png');">
+  </div>
+    </div>
+   
+
+    <div class="card">
+      <h3>Eventos Programados</h3>
+      <p>Revisa conferencias, talleres, juntas, actividades deportivas y eventos institucionales.</p>
+       <div class="card" style="background-image: url('depo.png');">
+  </div>
+    </div>
+   
+
+    <div class="card">
+      <h3>Aulas en Uso</h3>
+      <p>Consulta qué salones están ocupados actualmente y por quién.</p>
+      <div class="card" style="background-image: url('nose.png');"></div>
+    </div>
+    
+  
+
+    <div class="card">
+      <h3>Gestión por Perfil</h3>
+      <p>
+        • Alumno: Ver eventos y reservar aulas <br>
+        • Docente: Administrar clases y espacios <br>
+        • Administrador: Control total de reservas <br>
+        • Rector: Supervisión general del sistema
+      </p>
+      <div class="card" style="background-image: url('potro.png');"></div>
+    </div>
+  </div>
+
+  
+  <h2 style="margin-top: 50px; color:#4b0082;">Mapa de la Universidad</h2>
+  <p>Imagen interactiva con funciones parecidas a Google Maps.</p>
+
+  <div id="map" class="map-container"></div>
+</div>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+ 
+  const imageWidth = 2000;  
+  const imageHeight = 1300;
+
+  const map = L.map('map', {
+    crs: L.CRS.Simple,
+    minZoom: -2
+  });
+
+  const bounds = [[0, 0], [imageHeight, imageWidth]];
+
+
+  const image = L.imageOverlay('mapa.jpeg', bounds).addTo(map);
+
+  map.fitBounds(bounds);
+  map.setMaxBounds(bounds);
+</script>
+
+<footer>
+  &copy; 2025 Universidad Politécnica de Pachuca – Sistema de Reservas
+</footer>
+
+</body>
+</html>

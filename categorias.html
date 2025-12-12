@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espacios — Universidad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --morado-oscuro:#4B0082;
+      --morado-claro:#6E2CAC;
+      --blanco:#ffffff;
+      --gris:#f4f4f7;
+      --texto:#111827;
+      --radio:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--blanco);color:var(--texto)}
+    header{
+      background:linear-gradient(90deg,var(--morado-oscuro),var(--morado-claro));
+      color:var(--blanco);
+      padding:28px 20px;
+      border-bottom-left-radius:20px;
+      border-bottom-right-radius:20px;
+      box-shadow:0 6px 20px rgba(75,0,130,0.12);
+    }
+    .container{max-width:1100px;margin:28px auto;padding:0 20px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px
+    }
+    h1{margin:0;font-size:22px}
+    p.lead{margin:8px 0 0;opacity:0.95}
+
+  
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px}
+    .card{
+      background:linear-gradient(180deg,var(--blanco),var(--gris));
+      border-radius:12px;padding:18px;border:1px solid rgba(75,0,130,0.06);
+      box-shadow:0 6px 18px rgba(99, 47, 121, 0.06);transition:transform .18s ease,box-shadow .18s ease
+    }
+    .card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(75,0,130,0.12)}
+    .card .title{font-weight:600;color:var(--morado-oscuro);margin:0 0 8px}
+    .card .desc{margin:0;font-size:14px;line-height:1.45;color:#374151}
+
+  
+    .badge{display:inline-block;background:var(--morado-oscuro);color:var(--blanco);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:600}
+
+
+    footer{margin-top:34px;padding:18px 0;text-align:center;color:#6b7280}
+
+
+    .hero{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+    .hero .intro{max-width:720px}
+    @media (max-width:640px){header{padding:20px} .logo{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div  style="background-image: url('logo.png');"></div>
+        <div>
+          <h1>Mapa de espacios — Universidad</h1>
+          <p class="lead">Lista de los principales espacios disponibles: auditorio, explanada, edificios, aulas, biblioteca, canchas y más.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="intro">
+        <p style="margin:0">A continuación encontrarás una vista rápida de los espacios que se pueden reservar o utilizar en la universidad. Haz clic en cada espacio para ver más información (esto es un ejemplo estático).</p>
+      </div>
+     
+    </section>
+
+    <section class="grid" aria-label="Lista de espacios">
+      <article class="card" role="article">
+        <h3 class="title">Auditorio</h3>
+        <p class="desc">Espacio para conferencias, presentaciones y eventos académicos. Capacidad para grandes audiencias y equipo audiovisual.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Explanada</h3>
+        <p class="desc">Área abierta para eventos al aire libre, exposiciones y actividades estudiantiles.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Edificios</h3>
+        <p class="desc">Varios edificios que albergan aulas, oficinas administrativas y salas de laboratorio.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Aulas</h3>
+        <p class="desc">Aulas de distintos tamaños para clases regulares, prácticas y talleres.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Biblioteca</h3>
+        <p class="desc">Centro de estudio con colección de libros, salas de lectura y áreas de trabajo en grupo.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Canchas</h3>
+        <p class="desc">Instalaciones deportivas: canchas de fútbol, baloncesto, voleibol y áreas de entrenamiento.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Laboratorios</h3>
+        <p class="desc">Laboratorios de cómputo, física, química o especialidades técnicas según carrera.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Cafetería</h3>
+        <p class="desc">Punto de encuentro con servicio de cafetería, mesas para estudiar y descansar.</p>
+      </article>
+
+    </section>
+
+    <footer>
+
+    </footer>
+  </main>
+</body>
+</html>

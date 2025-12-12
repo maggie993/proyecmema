@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Usuarios UPP</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            border-left: 10px solid #4b0082;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4b0082;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .actions {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 15px;
+        }
+
+        .add-btn {
+            background: #4b0082;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .add-btn:hover {
+            background: #330066;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            background: #4b0082;
+            color: white;
+            text-transform: uppercase;
+            font-size: 13px;
+        }
+
+        tr:hover {
+            background: #f0e9ff;
+        }
+
+        .no-data {
+            text-align: center;
+            padding: 20px;
+            color: #555;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Usuarios Registrados</h2>
+
+        <div class="actions">
+            
+            <button class="add-btn"><a href="file:///C:/Users/Maggie/Downloads/Proyecto%20mis%20oco/formularioregistro.html">Agregar Usuario</a></button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Matrícula</th>
+                    <th>Rol</th>
+                </tr>
+            </thead>
+
+            <tbody>
+              
+                <tr>
+                    <td>Margarita Aranda</td>
+                    <td>margaritaaranda@micorreo.upp.edu.mx</td>
+                    <td>2431124885</td>
+                    <td>Alumno</td>
+                </tr>
+
+                <tr>
+                    <td> Carlos Montoya</td>
+                    <td>carlosmontoya@micorreo.upp.edu.mx</td>
+                    <td>2431124934</td>
+                    <td>Alumno</td>
+                </tr>
+
+          
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

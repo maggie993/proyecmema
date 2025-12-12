@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfiles Institucionales UPP - Versión 2</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #ececec;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1000px;
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+            border-top: 10px solid #4b0082;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4b0082;
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .profile-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .profile-item {
+            display: flex;
+            align-items: center;
+            background: #f8f4ff;
+            border: 1px solid #d6c9ff;
+            padding: 18px;
+            border-radius: 12px;
+            transition: 0.2s;
+        }
+
+        .profile-item:hover {
+            background: #e8dbff;
+            transform: scale(1.01);
+        }
+
+        .icon-box {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: #4b0082;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            margin-right: 20px;
+        }
+
+        .profile-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .profile-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #4b0082;
+            margin-bottom: 4px;
+        }
+
+        .profile-desc {
+            font-size: 14px;
+            color: #444;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Perfiles Institucionales</h2>
+
+        <div class="profile-list">
+
+            <div class="profile-item">
+                <div class="icon-box">A</div>
+                <div class="profile-info">
+                    <div class="profile-title">Administrador</div>
+                    <div class="profile-desc">Control total del sistema, gestión de usuarios, roles, categorías y espacios.</div>
+                </div>
+            </div>
+
+            <div class="profile-item">
+                <div class="icon-box">D</div>
+                <div class="profile-info">
+                    <div class="profile-title">Docente</div>
+                    <div class="profile-desc">Puede realizar reservaciones para actividades académicas y consultar su historial.</div>
+                </div>
+            </div>
+
+            <div class="profile-item">
+                <div class="icon-box">E</div>
+                <div class="profile-info">
+                    <div class="profile-title">Estudiante</div>
+                    <div class="profile-desc">Acceso a reservaciones básicas, historial y espacios disponibles.</div>
+                </div>
+            </div>
+
+            <div class="profile-item">
+                <div class="icon-box">C</div>
+                <div class="profile-info">
+                    <div class="profile-title">Coordinador</div>
+                    <div class="profile-desc">Gestiona espacios y supervisa reservaciones de su programa educativo.</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

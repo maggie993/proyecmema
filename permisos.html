@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Permisos — Universidad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --morado-oscuro:#4B0082;
+      --morado-claro:#6E2CAC;
+      --blanco:#ffffff;
+      --gris:#f7f5fb;
+      --texto:#111827;
+      --radio:12px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--blanco);color:var(--texto)}
+    header{background:linear-gradient(90deg,var(--morado-oscuro),var(--morado-claro));color:var(--blanco);padding:26px;border-bottom-left-radius:18px;border-bottom-right-radius:18px}
+    .container{max-width:1100px;margin:26px auto;padding:0 20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:54px;height:54px;border-radius:10px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 0;opacity:0.95}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+    .card{background:var(--gris);padding:16px;border-radius:10px;border:1px solid rgba(75,0,130,0.06);box-shadow:0 6px 16px rgba(99,47,121,0.04);transition:transform .15s ease}
+    .card:hover{transform:translateY(-6px)}
+    .title{color:var(--morado-oscuro);font-weight:600;margin:0 0 8px}
+    .desc{margin:0;font-size:14px;color:#374151}
+
+    .steps{margin-top:20px;padding:16px;border-radius:10px;background:linear-gradient(180deg,var(--blanco),#fbf7ff);border:1px dashed rgba(75,0,130,0.06)}
+    .steps ol{margin:0;padding-left:20px}
+
+    .form-sample{margin-top:18px;background:#fff;border-radius:10px;padding:14px;border:1px solid rgba(75,0,130,0.04)}
+    .form-row{display:flex;gap:10px;flex-wrap:wrap}
+    input,select,textarea{padding:10px;border-radius:8px;border:1px solid #e6e6ea;width:100%;font-family:inherit}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--morado-oscuro);color:var(--blanco);font-weight:600;border:none;cursor:pointer}
+
+    footer{margin-top:26px;text-align:center;color:#6b7280;padding-bottom:24px}
+    @media (max-width:640px){header{padding:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <h1>Permisos y solicitudes — Universidad</h1>
+          <p class="lead">Información sobre tipos de permisos, requisitos y cómo solicitar el uso de espacios institucionales.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid" aria-label="Tipos de permisos">
+      <article class="card">
+        <h3 class="title">Permiso de uso de espacios</h3>
+        <p class="desc">Solicitud para reservar auditorio, aulas, explanada o canchas para eventos y actividades.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Permiso académico</h3>
+        <p class="desc">Autorizaciones relacionadas con estancias, prácticas, visitas académicas o apoyo docente.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Permiso administrativo</h3>
+        <p class="desc">Aperturas, mantenimiento o permisos especiales para entrar a áreas restringidas.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Permiso de actividades deportivas</h3>
+        <p class="desc">Reservas y autorizaciones para usar canchas, gimnasios y áreas de entrenamiento.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Permiso de eventos culturales</h3>
+        <p class="desc">Autorización para ferias, muestras artísticas, conciertos y actividades culturales.</p>
+      </article>
+
+      <article class="card">
+        <h3 class="title">Permiso de seguridad</h3>
+        <p class="desc">Control y autorización en casos que requieren acompañamiento de seguridad institucional.</p>
+      </article>
+    </section>
+
+    <section class="steps" aria-label="Pasos para solicitar permiso">
+      <h4 style="margin-top:0;color:var(--morado-oscuro)">Pasos generales</h4>
+      <ol>
+        <li>Revisa el tipo de permiso que necesitas y los requisitos específicos.</li>
+        <li>Llena la solicitud con datos del solicitante, fecha, hora y descripción del evento.</li>
+        <li>Adjunta documentos requeridos (identificación, plan de actividades, responsables).</li>
+        <li>Envía la solicitud al departamento correspondiente y espera confirmación.</li>
+        <li>Recibe la autorización y respeta las normas de uso establecidas.</li>
+      </ol>
+    </section>
+
+    <section class="form-sample" aria-label="Formulario de ejemplo">
+      <h4 style="margin-top:0;color:var(--morado-oscuro)">Formulario de solicitud</h4>
+      <form>
+        <div class="form-row">
+          <div style="flex:1 1 220px">
+            <label for="nombre">Nombre del solicitante</label>
+            <input id="nombre" placeholder="Ej. María Pérez" />
+          </div>
+          <div style="flex:1 1 160px">
+            <label for="dependencia">Dependencia/Facultad</label>
+            <input id="dependencia" placeholder="Ej. Ingeniería" />
+          </div>
+        </div>
+
+        <div class="form-row" style="margin-top:10px">
+          <div style="flex:1 1 180px">
+            <label for="tipo">Tipo de permiso</label>
+            <select id="tipo">
+              <option>Permiso de uso de espacios</option>
+              <option>Permiso académico</option>
+              <option>Permiso deportivo</option>
+            </select>
+          </div>
+          <div style="flex:1 1 140px">
+            <label for="fecha">Fecha</label>
+            <input id="fecha" type="date" />
+          </div>
+        </div>
+
+        <div style="margin-top:10px">
+          <label for="descripcion">Descripción del evento / motivo</label>
+          <textarea id="descripcion" rows="3" placeholder="Breve descripción"></textarea>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+          <button class="btn" type="button">Enviar solicitud</button>
+          <small style="color:#6b7280">Este formulario es un ejemplo estático. Integra tu backend para procesar solicitudes.</small>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <p>Diseñado en morado y blanco — ejemplo estático de permisos institucionales.</p>
+    </footer>
+  </main>
+</body>
+</html>
